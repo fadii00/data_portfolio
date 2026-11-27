@@ -1,4 +1,4 @@
-# Data Analyst Portfolio | Mohamad Farhadi (Didi)
+# Data Analyst Portfolio | Mohamad Farhadi
 
 Applied Chemistry (Petrochemical) graduate, Universiti Teknologi PETRONAS. These projects use public data on Malaysian energy, commodities, the economy and manufacturing quality.
 
