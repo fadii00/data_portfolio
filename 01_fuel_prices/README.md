@@ -1,6 +1,8 @@
 # How closely do Malaysian pump prices follow global crude?
 
-**Project 1 · Oil & Gas** | Python, DuckDB (SQL), pandas, matplotlib
+**Project 1 · Oil & Gas** | Python, DuckDB (SQL), pandas, matplotlib, Tableau
+
+📊 **[Interactive Tableau dashboard](https://public.tableau.com/app/profile/farhadi.firdaus/viz/MalaysianFuelPricesvsGlobalCrude/FuelvsCrude)**
 
 Malaysia has set pump prices weekly under the Automatic Pricing Mechanism (APM) since April 2017. This project compares 9 years of weekly RON95, RON97 and diesel prices with the Brent crude price, after converting crude into the same unit (RM per litre), to see which fuels follow the world market and which are held flat by subsidies.
 
@@ -57,4 +59,4 @@ pip install duckdb pandas matplotlib openpyxl
 jupyter lab 01_fuel_prices.ipynb
 ```
 
-The raw data is included in `data/`. Set `REFRESH = True` in the notebook to download the latest data. Clean tables for Tableau are saved in `data/clean/`.
+The raw data is included in `data/`. Set `REFRESH = True` in the notebook to download the latest data. Clean tables for Tableau are saved in `data/clean/` (`tableau_*.csv` feed the [dashboard](https://public.tableau.com/app/profile/farhadi.firdaus/viz/MalaysianFuelPricesvsGlobalCrude/FuelvsCrude)).
